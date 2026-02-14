@@ -15,7 +15,6 @@ async function seed() {
       price: 25000 + Math.random()*50000,
       mrp: 80000,
       currency: "Rupee",
-
       unitsSold: Math.floor(Math.random()*4000),
       returnRate: Math.random()*0.1,
       complaints: Math.floor(Math.random()*10),
@@ -34,5 +33,4 @@ async function seed() {
 
   console.log("1200 products added");
 }
-
 seed();

@@ -10,7 +10,6 @@ function score(p, q) {
 
   // ratings
   s += p.rating * 6;
-
   // sales popularity
   s += Math.min(p.unitsSold / 50, 25);
 

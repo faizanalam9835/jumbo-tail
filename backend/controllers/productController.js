@@ -6,7 +6,6 @@ const { rank } = require('../services/rankingService');
 // STORE PRODUCT
 exports.storeProduct = async (req, res) => {
   try {
-
     const p = new Product(req.body);
     await p.save();
 

@@ -11,7 +11,6 @@ async function scrapePhones() {
   const $ = cheerio.load(html.data);
 
   let data = [];
-
   $(".product").each((i, el) => {
 
     data.push({

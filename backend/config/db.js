@@ -9,6 +9,4 @@ const connectDb = async (params) => {
         console.error({message : "Mongodb connection failed.." , error : error.message})
     }
 }
-
-
 module.exports = connectDb;

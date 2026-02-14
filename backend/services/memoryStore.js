@@ -11,7 +11,6 @@ module.exports = {
   all() {
     return store;
   },
-
   updateMeta(id, meta) {
     const p = store.find(x => x._id == id);
     if (!p) return null;

@@ -9,7 +9,6 @@ const MetadataSchema = new mongoose.Schema({
   color: String,
   type: String   
 });
-
 const ProductSchema = new mongoose.Schema({
   title: String,
   description: String,
