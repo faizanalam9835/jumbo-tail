@@ -1,18 +1,18 @@
-// simple in-memory DB if mongo not used
+// In-memory fallback store
 let store = [];
 
 module.exports = {
-  save(p) {
-    p._id = store.length + 1;
-    store.push(p);
-    return p;
+  save(product) {
+    store.push(product);
+    return product;
   },
 
   all() {
     return store;
   },
+
   updateMeta(id, meta) {
-    const p = store.find(x => x._id == id);
+    const p = store.find(x => x._id.toString() === id);
     if (!p) return null;
 
     p.metadata = meta;

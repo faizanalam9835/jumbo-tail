@@ -1,0 +1,8 @@
+User: mujhe sasta iphone chahiye
+System: intent = price sensitive
+Ranking logic applied: price + stock + popularity
+Result: iPhone 13 ranked highest
+
+User: more storage wala phone
+System: metadata.storage intent detected
+Result: iPhone 14 256GB ranked higher
